@@ -41,7 +41,14 @@ Development of a vertical classification model that builds on horizontal results
 <div class="talk-row">
     <div class="talk-year">2026</div>
     <div class="talk-content">
-            <p>
+        <p>
+            <span class="highlight-color">Lea Fischbach</span>,
+            2026.
+            <a href=" https://doi.org/10.17192/regiolingua.2026.3.1.9093" target="_blank" rel="noopener noreferrer">
+                Dialekte in Hessen. Das Informationsportal zur Sprachgeographie</a>.
+            In <em>RegioLingua. Zeitschrift für Regionale Sprache Und Literatur</em>, 3(1), pages 129–141. doi: 10.17192/regiolingua.2026.3.1.9093.
+        </p>
+        <p>
             <span class="highlight-color">Lea Fischbach</span>,
             Alfred Lameli, Lucie Flek.
             2026.
