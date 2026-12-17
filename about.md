@@ -43,6 +43,14 @@ Development of a vertical classification model that builds on horizontal results
     <div class="talk-content">
         <p>
             <span class="highlight-color">Lea Fischbach</span>,
+            Lucie Flek, Alfred Lameli.
+            2027.
+            How Adaptive Are Dialect Speakers? Automated Analysis of Dialect Intensity Trajectories Across Speaking Situations.
+            Accepted for publication in the proceedings of the the <em>20th Conference of the European Chapter of the Association for Computational Linguistics (EACL)</em>,
+            Athens, Greece (forthcoming).
+        </p>
+        <p>
+            <span class="highlight-color">Lea Fischbach</span>.
             2026.
             <a href=" https://doi.org/10.17192/regiolingua.2026.3.1.9093" target="_blank" rel="noopener noreferrer">
                 Dialekte in Hessen. Das Informationsportal zur Sprachgeographie</a>.
