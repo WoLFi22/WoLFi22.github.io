@@ -39,7 +39,7 @@ Development of a vertical classification model that builds on horizontal results
 
 # Publications
 <div class="talk-row">
-    <div class="talk-year">2026</div>
+    <div class="talk-year">2027</div>
     <div class="talk-content">
         <p>
             <span class="highlight-color">Lea Fischbach</span>,
@@ -49,6 +49,12 @@ Development of a vertical classification model that builds on horizontal results
             Accepted for publication in the proceedings of the the <em>20th Conference of the European Chapter of the Association for Computational Linguistics (EACL)</em>,
             Athens, Greece (forthcoming).
         </p>
+    </div>
+</div>
+
+<div class="talk-row">
+    <div class="talk-year">2026</div>
+    <div class="talk-content">
         <p>
             <span class="highlight-color">Lea Fischbach</span>.
             2026.
